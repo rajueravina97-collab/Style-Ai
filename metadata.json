@@ -1,0 +1,7 @@
+{
+  "name": "StyleAI - Intelligent Fashion Stylist",
+  "description": "An AI-powered personal styling platform that analyzes skin tone and gender to provide tailored fashion recommendations, hairstyles, and curated shopping links.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
